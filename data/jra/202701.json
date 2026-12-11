@@ -16,7 +16,13 @@
               }
             ],
             "gradeRace":[],
-            "option":[]
+            "option":[
+              {
+                "local":true,
+                "free-pass":"中山・京都",
+                "free-pass_link":"/facilities/freepass/2027.html"
+              }
+            ]
           }
         ]
       },
@@ -53,7 +59,11 @@
                 "grade":"L"
               }
             ],
-            "option":[]
+            "option":[
+              {
+                "local":true
+              }
+            ]
           }
         ]
       },
@@ -84,7 +94,11 @@
                 "grade":"L"
               }
             ],
-            "option":[]
+            "option":[
+              {
+                "local":true
+              }
+            ]
           }
         ]
       },
@@ -117,7 +131,10 @@
             ],
             "option":[
               {
-                "day-color":"red"
+                "day-color":"red",
+                "local":true,
+                "free-pass":"中山・京都",
+                "free-pass_link":"/facilities/freepass/2027.html"
               }
             ]
           }
@@ -153,7 +170,11 @@
                 "grade":"G2"
               }
             ],
-            "option":[]
+            "option":[
+              {
+                "local":true
+              }
+            ]
           }
         ]
       },
@@ -186,7 +207,11 @@
               }
             ],
             "gradeRace":[],
-            "option":[]
+            "option":[
+              {
+                "local":true
+              }
+            ]
           }
         ]
       },
@@ -217,7 +242,11 @@
                 "grade":"L"
               }
             ],
-            "option":[]
+            "option":[
+              {
+                "local":true
+              }
+            ]
           }
         ]
       },
@@ -248,7 +277,11 @@
                 "grade":"G2"
               }
             ],
-            "option":[]
+            "option":[
+              {
+                "local":true
+              }
+            ]
           }
         ]
       },
@@ -282,7 +315,13 @@
                 "grade":"L"
               }
             ],
-            "option":[]
+            "option":[
+              {
+                "local":true,
+                "free-pass":"小倉",
+                "free-pass_link":"/facilities/freepass/2027.html"
+              }
+            ]
           }
         ]
       },
@@ -316,7 +355,11 @@
                 "grade":"L"
               }
             ],
-            "option":[]
+            "option":[
+              {
+                "local":true
+              }
+            ]
           }
         ]
       },
@@ -352,9 +395,160 @@
             ],
             "option":[
               {
+                "local":true,
                 "news-title":"根岸SはG&#8545;格付申請中"
               }
             ]
+          }
+        ]
+      },
+      {
+        "date":"2",
+        "day":"土",
+        "info":[
+          {
+            "option":[
+              {
+                "local":true
+              }
+            ],
+            "race":[],
+            "gradeRace":[]
+          }
+        ]
+      },
+      {
+        "date":"7",
+        "day":"木",
+        "info":[
+          {
+            "option":[
+              {
+                "local":true
+              }
+            ],
+            "race":[],
+            "gradeRace":[]
+          }
+        ]
+      },
+      {
+        "date":"13",
+        "day":"水",
+        "info":[
+          {
+            "option":[
+              {
+                "local":true
+              }
+            ],
+            "race":[],
+            "gradeRace":[]
+          }
+        ]
+      },
+      {
+        "date":"14",
+        "day":"木",
+        "info":[
+          {
+            "option":[
+              {
+                "local":true
+              }
+            ],
+            "race":[],
+            "gradeRace":[]
+          }
+        ]
+      },
+      {
+        "date":"19",
+        "day":"火",
+        "info":[
+          {
+            "option":[
+              {
+                "local":true
+              }
+            ],
+            "race":[],
+            "gradeRace":[]
+          }
+        ]
+      },
+      {
+        "date":"20",
+        "day":"水",
+        "info":[
+          {
+            "option":[
+              {
+                "local":true
+              }
+            ],
+            "race":[],
+            "gradeRace":[]
+          }
+        ]
+      },
+      {
+        "date":"21",
+        "day":"木",
+        "info":[
+          {
+            "option":[
+              {
+                "local":true
+              }
+            ],
+            "race":[],
+            "gradeRace":[]
+          }
+        ]
+      },
+      {
+        "date":"26",
+        "day":"火",
+        "info":[
+          {
+            "option":[
+              {
+                "local":true
+              }
+            ],
+            "race":[],
+            "gradeRace":[]
+          }
+        ]
+      },
+      {
+        "date":"27",
+        "day":"水",
+        "info":[
+          {
+            "option":[
+              {
+                "local":true
+              }
+            ],
+            "race":[],
+            "gradeRace":[]
+          }
+        ]
+      },
+      {
+        "date":"28",
+        "day":"木",
+        "info":[
+          {
+            "option":[
+              {
+                "local":true
+              }
+            ],
+            "race":[],
+            "gradeRace":[]
           }
         ]
       }
